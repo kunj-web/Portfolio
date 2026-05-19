@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kunj Bihari — Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400&family=DM+Mono:wght@300;400&family=Syne:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- CURSOR — outside intro/main so it's always rendered on top -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ── INTRO ── -->
+    <div id="intro" aria-hidden="true">
+      <div class="intro-grid"></div>
+      <div class="intro-eye">Portfolio — 2026</div>
+      <div class="intro-name">
+        <div class="word"><span>Kunj</span></div>
+        <div class="word"><span>Bihari</span></div>
+      </div>
+      <div class="intro-role">Full Stack Developer</div>
+      <div class="intro-bar"></div>
+      <div class="intro-exit"></div>
+    </div>
+
+    <!-- ── MAIN ── -->
+    <div id="main">
+      <!-- NAV -->
+      <nav id="nav">
+        <a class="nav-logo" href="#hero">KB<span>.</span></a>
+        <div class="nav-right">
+          <ul class="nav-links" id="navLinks" role="list">
+            <li><a href="#hero" onclick="closeNav()">Home</a></li>
+            <li><a href="#about" onclick="closeNav()">About</a></li>
+            <li><a href="#skills" onclick="closeNav()">Skills</a></li>
+            <li><a href="#projects" onclick="closeNav()">Projects</a></li>
+            <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+          </ul>
+          <!-- THEME TOGGLE -->
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle light/dark mode"
+          >
+            <span class="theme-icon">
+              <span class="sun">☀</span>
+              <span class="moon">☽</span>
+            </span>
+          </button>
+          <button
+            class="hamburger"
+            id="ham"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- HERO -->
+      <section id="hero">
+        <div class="hero-bg-text" aria-hidden="true">KB</div>
+        <div class="hero-meta reveal">
+          <div>Full Stack Dev</div>
+          <div>India · 2026</div>
+          <div style="margin-top: 0.4rem; opacity: 0.5">Open to work</div>
+        </div>
+        <h1 class="hero-title reveal d1">
+          Building<br /><em>things</em><br />that <em>matter.</em>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-desc reveal d2">
+            I craft full-stack products with clean code, thoughtful UX, and a
+            drive to solve real problems.
+          </p>
+          <div class="hero-cta reveal d3">
+            <a href="#projects" class="btn btn-p">View Work</a>
+            <a href="#contact" class="btn btn-s">Say Hello</a>
+          </div>
+        </div>
+        <div class="hero-scroll-hint reveal d4" aria-hidden="true">
+          <div class="scroll-line"></div>
+          <div class="scroll-label">Scroll</div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="section-label reveal">About me</div>
+        <div class="about-grid">
+          <div>
+            <h2 class="about-heading reveal">
+              Focused<br /><em>builder</em><br />&amp; relentless<br />problem-solver.
+            </h2>
+            <div class="about-body reveal d2">
+              <p>
+                I'm Kunj Bihari — a self-taught full stack developer who turns
+                ideas into real, working products. I obsess over clean
+                architecture, fast load times, and interfaces that just feel
+                right.
+              </p>
+              <p>
+                My approach: understand the problem deeply, build with
+                intention, and ship something worth using. Whether it's a
+                backend API or a pixel-perfect UI, I care about all of it.
+              </p>
+            </div>
+            <div class="stats-grid reveal d3">
+              <div class="stat">
+                <div class="stat-n">5</div>
+                <div class="stat-l">Live Projects</div>
+              </div>
+              <div class="stat">
+                <div class="stat-n">∞</div>
+                <div class="stat-l">Curiosity</div>
+              </div>
+              <div class="stat">
+                <div class="stat-n">100%</div>
+                <div class="stat-l">Self-Taught</div>
+              </div>
+              <div class="stat">
+                <div class="stat-n">0</div>
+                <div class="stat-l">Days Without Code</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual reveal-x d2">
+            <div class="about-frame">
+              <img
+                src="profile.jpg"
+                alt="Kunj Bihari"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  object-position: center top;
+                  display: block;
+                "
+              />
+            </div>
+            <div class="frame-badge">Available for work ↗</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="skills-top">
+          <div>
+            <div class="section-label reveal">What I use</div>
+            <h2 class="skills-heading reveal d1">
+              Skills &amp;<br /><em style="font-style: italic; font-weight: 400"
+                >Tools</em
+              >
+            </h2>
+          </div>
+          <div class="skills-sub reveal d2">
+            Technologies<br />I work with daily
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill reveal">
+            <span class="skill-ico">🐍</span>
+            <div class="skill-nm">Python</div>
+            <div class="skill-cat">Language</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d1">
+            <span class="skill-ico">🟨</span>
+            <div class="skill-nm">javascript</div>
+            <div class="skill-cat">Language</div>
+            <div class="skill-lvl">Advanced</div>
+          </div>
+          <div class="skill reveal d2">
+            <span class="skill-ico">🔷</span>
+            <div class="skill-nm">TypeScript</div>
+            <div class="skill-cat">Language</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d3">
+            <span class="skill-ico">⚛</span>
+            <div class="skill-nm">ReactJS</div>
+            <div class="skill-cat">Frontend</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d1">
+            <span class="skill-ico">▲</span>
+            <div class="skill-nm">Next.js</div>
+            <div class="skill-cat">Framework</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d2">
+            <span class="skill-ico">⚡</span>
+            <div class="skill-nm">FastAPI</div>
+            <div class="skill-cat">Backend</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d3">
+            <span class="skill-ico">🐘</span>
+            <div class="skill-nm">PostgreSQL</div>
+            <div class="skill-cat">Database</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d4">
+            <span class="skill-ico">🐳</span>
+            <div class="skill-nm">Docker</div>
+            <div class="skill-cat">DevOps</div>
+            <div class="skill-lvl">Intermediate</div>
+          </div>
+          <div class="skill reveal d2">
+            <span class="skill-ico">☁</span>
+            <div class="skill-nm">REST APIs</div>
+            <div class="skill-cat">Backend</div>
+            <div class="skill-lvl">Advanced</div>
+          </div>
+          <div class="skill reveal d3">
+            <span class="skill-ico">🎨</span>
+            <div class="skill-nm">Tailwind CSS</div>
+            <div class="skill-cat">Styling</div>
+            <div class="skill-lvl">Advanced</div>
+          </div>
+          <div class="skill reveal d4">
+            <span class="skill-ico">📮</span>
+            <div class="skill-nm">Postman</div>
+            <div class="skill-cat">Testing</div>
+            <div class="skill-lvl">Proficient</div>
+          </div>
+          <div class="skill reveal d5">
+            <span class="skill-ico">🔧</span>
+            <div class="skill-nm">Git / GitHub</div>
+            <div class="skill-cat">Version Control</div>
+            <div class="skill-lvl">Advanced</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="section-label reveal">Selected Work</div>
+        <h2 class="proj-heading reveal d1">Projects</h2>
+        <div class="proj-list">
+          <div class="proj-card reveal">
+            <div class="proj-num">01</div>
+            <div class="proj-info">
+              <div class="proj-title">Resumatch</div>
+              <p class="proj-desc">
+                AI-powered job application tracker and resume matcher. Paste any job posting and instantly see how well your resume matches, which skills you're missing, and what keywords to add.
+              </p>
+              <div class="tags">
+                <span class="tag">React</span><span class="tag">FastAPI</span>
+                <span class="tag">AI</span><span class="tag">PostgreSQL</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Docker</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://github.com/kunj-web/resumatch" class="proj-link" target="_blank">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="proj-arrow">↗</div>
+          </div>
+          <div class="proj-card reveal d1">
+            <div class="proj-num">02</div>
+            <div class="proj-info">
+              <div class="proj-title">APICanary</div>
+              <p class="proj-desc">
+                APICanary is a simple but powerful SaaS platform that monitors your API endpoints and notifies you the moment something goes wrong — via Telegram.
+                Instead of finding out from angry users that your API is down, APICanary checks your endpoints every few minutes and alerts you instantly.
+              </p>
+              <div class="tags">
+                <span class="tag">TypeScript</span><span class="tag">FastAPI</span>
+                <span class="tag">PostgreSQL</span
+                ><span class="tag">Redis</span
+                ><span class="tag">Celery</span
+                ><span class="tag">REST API</span  
+                ><span class="tag">Docker</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://github.com/kunj-web/apicanary" class="proj-link" target="_blank">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="proj-arrow">↗</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="section-label reveal">Get in touch</div>
+        <h2 class="contact-heading reveal d1">
+          Let's build<br /><em>something</em><br />together.
+        </h2>
+        <div class="contact-rows reveal d2">
+          <a href="mailto:singhkunj007@gmail.com" class="contact-row">
+            <div class="cr-info">
+              <span class="cr-label">Email</span
+              ><span class="cr-value">singhkunj007@gmail.com</span>
+            </div>
+            <span class="cr-arrow">↗</span>
+          </a>
+          <a href="tel:+919876543210" class="contact-row">
+            <div class="cr-info">
+              <span class="cr-label">Phone</span
+              ><span class="cr-value">+91 9570734929</span>
+            </div>
+            <span class="cr-arrow">↗</span>
+          </a>
+          <a
+            href="https://github.com/kunj-web"
+            target="_blank"
+            rel="noopener"
+            class="contact-row"
+          >
+            <div class="cr-info">
+              <span class="cr-label">GitHub</span
+              ><span class="cr-value">github.com/kunjbihari</span>
+            </div>
+            <span class="cr-arrow">↗</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/kunj-bihari-6461402a6/"
+            target="_blank"
+            rel="noopener"
+            class="contact-row"
+          >
+            <div class="cr-info">
+              <span class="cr-label">LinkedIn</span
+              ><span class="cr-value">linkedin.com/kunjbihari</span>
+            </div>
+            <span class="cr-arrow">↗</span>
+          </a>
+          <a
+            href="https://x.com/trekker_indian"
+            target="_blank"
+            rel="noopener"
+            class="contact-row"
+          >
+            <div class="cr-info">
+              <span class="cr-label">Twitter / X</span
+              ><span class="cr-value">@kunjbihari</span>
+            </div>
+            <span class="cr-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <div class="foot-copy">© 2026 Kunj Bihari · All rights reserved.</div>
+        <div class="foot-made">Designed &amp; built with obsession.</div>
+      </footer>
+    </div>
+    <!-- /main -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
